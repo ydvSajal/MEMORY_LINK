@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-shell: #0e0e10;
+  --color-card: #121214;
+  --color-card-hover: #151517;
+}
+
+/* Hide scrollbar in sidebar while keeping scroll functionality */
+.sidebar-scroll {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+.sidebar-scroll::-webkit-scrollbar {
+  display: none; /* Chrome/Safari/Opera */
+}
+
